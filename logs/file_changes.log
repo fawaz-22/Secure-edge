@@ -1,0 +1,25 @@
+2026-03-29T19:45:16.032855 | file created /opt/secure_edge/watch/test_folder/a.txt
+2026-03-29T19:45:33.194668 | file modified /opt/secure_edge/watch/test_folder/a.txt
+2026-03-29T19:45:47.746390 | file modified /opt/secure_edge/watch/test_folder/a.txt
+2026-03-29T19:45:58.196586 | file moved /opt/secure_edge/watch/test_folder/a.txt -> /opt/secure_edge/watch/test_folder/b.txt
+2026-03-29T19:46:12.062622 | file deleted /opt/secure_edge/watch/test_folder/b.txt
+2026-03-29T21:21:07.282440 | file created /opt/secure_edge/watch/test_folder/test.txt
+2026-03-29T21:21:25.708417 | file modified /opt/secure_edge/watch/test_folder/test.txt
+2026-03-29T21:21:33.289752 | file deleted /opt/secure_edge/watch/test_folder/test.txt
+2026-03-29T21:25:21.149628 | file created /opt/secure_edge/watch/test_folder/check1.txt
+2026-03-29T21:25:27.555131 | file modified /opt/secure_edge/watch/test_folder/check1.txt
+2026-03-29T21:25:33.498808 | file modified /opt/secure_edge/watch/test_folder/check1.txt
+2026-03-29T21:25:39.441666 | file moved /opt/secure_edge/watch/test_folder/check1.txt -> /opt/secure_edge/watch/test_folder/check2.txt
+2026-03-29T21:25:46.512334 | file deleted /opt/secure_edge/watch/test_folder/check2.txt
+2026-03-30T09:37:26.678151 | file created /opt/secure_edge/watch/test_folder/file3.txt
+2026-03-30T09:37:35.349100 | file modified /opt/secure_edge/watch/test_folder/file3.txt
+2026-03-30T10:40:30.660774 | file created /opt/secure_edge/watch/test_folder/test1.txt
+2026-03-30T10:40:38.102646 | file modified /opt/secure_edge/watch/test_folder/test1.txt
+2026-03-30T10:40:45.060206 | file modified /opt/secure_edge/watch/test_folder/test1.txt
+2026-03-30T10:40:51.790278 | file moved /opt/secure_edge/watch/test_folder/test1.txt -> /opt/secure_edge/watch/test_folder/test2.txt
+2026-03-30T10:40:58.134035 | file deleted /opt/secure_edge/watch/test_folder/test2.txt
+2026-03-30T10:41:28.157210 | file created /opt/secure_edge/watch/test_folder/test1.txt
+2026-03-30T10:41:35.248185 | file modified /opt/secure_edge/watch/test_folder/test1.txt
+2026-03-30T10:41:41.797276 | file modified /opt/secure_edge/watch/test_folder/test1.txt
+2026-03-30T10:41:47.940274 | file moved /opt/secure_edge/watch/test_folder/test1.txt -> /opt/secure_edge/watch/test_folder/test2.txt
+2026-03-30T10:41:54.289901 | file deleted /opt/secure_edge/watch/test_folder/test2.txt

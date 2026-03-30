@@ -1,0 +1,10 @@
+{
+  "device_id": "device-001",
+  "aws_endpoint": "a11u3ql5swrcp4-ats.iot.us-east-1.amazonaws.com",
+  "port": 8883,
+  "pub_topic": "secure_edge/telemetry",
+  "status_topic": "secure_edge/status",
+  "heartbeat_topic": "secure_edge/heartbeat",
+  "alert_topic": "secure_edge/alerts",
+  "watch_folder": "/opt/secure_edge/watch/test_folder"
+}

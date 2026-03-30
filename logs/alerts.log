@@ -1,0 +1,64 @@
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774793528}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774793648}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774793705}
+{"device_id": "device-001", "alert": "file created /opt/secure_edge/watch/test_folder/a.txt", "timestamp": 1774793716}
+{"device_id": "device-001", "alert": "file modified /opt/secure_edge/watch/test_folder/a.txt", "timestamp": 1774793733}
+{"device_id": "device-001", "alert": "file modified /opt/secure_edge/watch/test_folder/a.txt", "timestamp": 1774793747}
+{"device_id": "device-001", "alert": "file moved /opt/secure_edge/watch/test_folder/a.txt -> /opt/secure_edge/watch/test_folder/b.txt", "timestamp": 1774793758}
+{"device_id": "device-001", "alert": "file deleted /opt/secure_edge/watch/test_folder/b.txt", "timestamp": 1774793772}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774793795}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774793827}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774793987}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774794068}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774794304}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774795265}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774795307}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774795470}
+{"device_id": "device-001", "alert": "service_a stopped", "timestamp": 1774795547}
+{"device_id": "device-001", "alert": "service_a started", "timestamp": 1774799267}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774799269}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774799309}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774799446}
+{"device_id": "device-001", "alert": "file created /opt/secure_edge/watch/test_folder/test.txt", "timestamp": 1774799467}
+{"device_id": "device-001", "alert": "hash baseline added /opt/secure_edge/watch/test_folder/test.txt", "timestamp": 1774799469}
+{"device_id": "device-001", "alert": "file modified /opt/secure_edge/watch/test_folder/test.txt", "timestamp": 1774799485}
+{"device_id": "device-001", "alert": "hash baseline missing /opt/secure_edge/watch/test_folder/test.txt", "timestamp": 1774799492}
+{"device_id": "device-001", "alert": "file deleted /opt/secure_edge/watch/test_folder/test.txt", "timestamp": 1774799493}
+{"device_id": "device-001", "alert": "service_a stopped", "timestamp": 1774799655}
+{"device_id": "device-001", "alert": "service_a started", "timestamp": 1774799697}
+{"device_id": "device-001", "alert": "file created /opt/secure_edge/watch/test_folder/check1.txt", "timestamp": 1774799721}
+{"device_id": "device-001", "alert": "file modified /opt/secure_edge/watch/test_folder/check1.txt", "timestamp": 1774799727}
+{"device_id": "device-001", "alert": "file modified /opt/secure_edge/watch/test_folder/check1.txt", "timestamp": 1774799733}
+{"device_id": "device-001", "alert": "file moved /opt/secure_edge/watch/test_folder/check1.txt -> /opt/secure_edge/watch/test_folder/check2.txt", "timestamp": 1774799739}
+{"device_id": "device-001", "alert": "file deleted /opt/secure_edge/watch/test_folder/check2.txt", "timestamp": 1774799746}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774800052}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774801131}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774801219}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774801290}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774801521}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774843582}
+{"device_id": "device-001", "alert": "file created /opt/secure_edge/watch/test_folder/file3.txt", "timestamp": 1774843646}
+{"device_id": "device-001", "alert": "hash baseline added /opt/secure_edge/watch/test_folder/file3.txt", "timestamp": 1774843649}
+{"device_id": "device-001", "alert": "file modified /opt/secure_edge/watch/test_folder/file3.txt", "timestamp": 1774843655}
+{"device_id": "device-001", "alert": "service_a stopped", "timestamp": 1774843702}
+{"device_id": "device-001", "alert": "service_a started", "timestamp": 1774843791}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774843881}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774844174}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774844523}
+{"device_id": "device-001", "alert": "service_a started", "timestamp": 1774846625}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774846770}
+{"device_id": "device-001", "alert": "file created /opt/secure_edge/watch/test_folder/test1.txt", "timestamp": 1774847430}
+{"device_id": "device-001", "alert": "file modified /opt/secure_edge/watch/test_folder/test1.txt", "timestamp": 1774847438}
+{"device_id": "device-001", "alert": "file modified /opt/secure_edge/watch/test_folder/test1.txt", "timestamp": 1774847445}
+{"device_id": "device-001", "alert": "file moved /opt/secure_edge/watch/test_folder/test1.txt -> /opt/secure_edge/watch/test_folder/test2.txt", "timestamp": 1774847451}
+{"device_id": "device-001", "alert": "file deleted /opt/secure_edge/watch/test_folder/test2.txt", "timestamp": 1774847458}
+{"device_id": "device-001", "alert": "file created /opt/secure_edge/watch/test_folder/test1.txt", "timestamp": 1774847488}
+{"device_id": "device-001", "alert": "file modified /opt/secure_edge/watch/test_folder/test1.txt", "timestamp": 1774847495}
+{"device_id": "device-001", "alert": "file modified /opt/secure_edge/watch/test_folder/test1.txt", "timestamp": 1774847501}
+{"device_id": "device-001", "alert": "file moved /opt/secure_edge/watch/test_folder/test1.txt -> /opt/secure_edge/watch/test_folder/test2.txt", "timestamp": 1774847507}
+{"device_id": "device-001", "alert": "file deleted /opt/secure_edge/watch/test_folder/test2.txt", "timestamp": 1774847514}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774848014}
+{"device_id": "device-001", "alert": "service_a stopped", "timestamp": 1774848653}
+{"device_id": "device-001", "alert": "service_a started", "timestamp": 1774848695}
+{"device_id": "device-001", "alert": "service_a stopped", "timestamp": 1774848978}
+{"device_id": "device-001", "alert": "service_a started", "timestamp": 1774849046}
