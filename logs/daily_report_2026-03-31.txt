@@ -1,0 +1,56 @@
+Daily Security Activity Report
+Period: 2026-03-31
+Generated At: 31-03-2026 06:30:55 PM
+Severity Level: High
+Top Risk Summary: Multiple security alerts detected and require immediate review.
+Comparison Note: Alerts activity was dominant in this reporting window.
+
+Summary
+- Total file events: 15
+- Files created: 3
+- Files modified: 6
+- Files deleted: 3
+- Other events: 3
+- Total alerts: 26
+
+AI Insights
+- Most activity was modification-based, suggesting active testing or file updates.
+- Delete operations were observed and should be verified to ensure they were expected.
+- Delete activity appears relatively high and may indicate cleanup behavior or possible tampering.
+- Alert-triggering activity was detected and should be reviewed for security relevance.
+- Multiple alerts in the same reporting window may indicate unstable or suspicious behavior.
+- Activity was clustered around 2026-03-31 09:00, which may indicate focused manual testing or burst behavior.
+
+Anomaly Detection
+- High delete activity detected.
+- Multiple alerts detected in the same reporting window.
+- Activity spike detected around 2026-03-31 09:00.
+
+Recommendations
+- Review delete actions to confirm they were intentional.
+- Track repeated delete attempts and compare them with normal usage patterns.
+- Review alert logs alongside file activity to identify cause and timing.
+
+Recent Alerts
+- 2026-03-31 18:07:19 - TEST ALERT - manual validation
+- heartbeat missing from service_a (device-001)
+- service_a started (device-001)
+- heartbeat missing from service_a (device-001)
+- heartbeat missing from service_a (device-001)
+- file deleted /opt/secure_edge/watch/test_folder/test2.txt (device-001)
+- file moved /opt/secure_edge/watch/test_folder/test1.txt -> /opt/secure_edge/watch/test_folder/test2.txt (device-001)
+- file modified /opt/secure_edge/watch/test_folder/test1.txt (device-001)
+- heartbeat missing from service_a (device-001)
+- file modified /opt/secure_edge/watch/test_folder/test1.txt (device-001)
+
+Recent File Events
+- 2026-03-31T12:22:03.069687 | file deleted /opt/secure_edge/watch/test_folder/test2.txt
+- 2026-03-31T12:21:58.259026 | file moved /opt/secure_edge/watch/test_folder/test1.txt -> /opt/secure_edge/watch/test_folder/test2.txt
+- 2026-03-31T12:21:53.650420 | file modified /opt/secure_edge/watch/test_folder/test1.txt
+- 2026-03-31T12:21:19.960951 | file modified /opt/secure_edge/watch/test_folder/test1.txt
+- 2026-03-31T12:21:15.224414 | file created /opt/secure_edge/watch/test_folder/test1.txt
+- 2026-03-31T09:58:29.454885 | file deleted /opt/secure_edge/watch/test_folder/test2.txt
+- 2026-03-31T09:58:24.942493 | file moved /opt/secure_edge/watch/test_folder/test1.txt -> /opt/secure_edge/watch/test_folder/test2.txt
+- 2026-03-31T09:58:20.648636 | file modified /opt/secure_edge/watch/test_folder/test1.txt
+- 2026-03-31T09:58:16.349386 | file modified /opt/secure_edge/watch/test_folder/test1.txt
+- 2026-03-31T09:58:11.989854 | file created /opt/secure_edge/watch/test_folder/test1.txt
