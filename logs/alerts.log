@@ -101,3 +101,5 @@
 2026-03-31 18:07:19 - TEST ALERT - manual validation
 {"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774963779}
 {"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774964469}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774964678}
+{"device_id": "device-001", "alert": "heartbeat missing from service_a", "timestamp": 1774964825}

@@ -14734,3 +14734,149 @@
 2026-03-31T19:12:02.427911 | service_a_running=True heartbeat_ok=False
 2026-03-31T19:12:07.449007 | service_a_running=True heartbeat_ok=False
 2026-03-31T19:12:12.471373 | service_a_running=True heartbeat_ok=False
+2026-03-31T19:12:17.535304 | service_a_running=True heartbeat_ok=False
+2026-03-31T19:12:22.556520 | service_a_running=True heartbeat_ok=False
+2026-03-31T19:12:27.578257 | service_a_running=True heartbeat_ok=False
+2026-03-31T19:12:32.599173 | service_a_running=True heartbeat_ok=False
+2026-03-31T19:12:37.622065 | service_a_running=True heartbeat_ok=False
+2026-03-31T19:12:42.576078 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964464}
+2026-03-31T19:12:42.576722 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964454}
+2026-03-31T19:12:42.686270 | service_a_running=True heartbeat_ok=False
+2026-03-31T19:12:43.184198 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964474}
+2026-03-31T19:12:43.184612 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964494}
+2026-03-31T19:12:43.184833 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964484}
+2026-03-31T19:12:43.184975 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964524}
+2026-03-31T19:12:43.185157 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964504}
+2026-03-31T19:12:43.185304 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964514}
+2026-03-31T19:12:43.185478 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964534}
+2026-03-31T19:12:43.185609 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964544}
+2026-03-31T19:12:43.185761 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964554}
+2026-03-31T19:12:47.710162 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:12:47.926996 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964564}
+2026-03-31T19:12:52.732080 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:12:56.414898 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964574}
+2026-03-31T19:12:57.753132 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:13:02.776191 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:13:05.543663 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964584}
+2026-03-31T19:13:07.796621 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:13:12.817163 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:13:15.754647 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964594}
+2026-03-31T19:13:17.833919 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:13:22.847572 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:13:27.632069 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964604}
+2026-03-31T19:13:27.860788 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:13:32.924983 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:13:37.946171 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:13:40.307114 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964614}
+2026-03-31T19:13:42.958143 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:13:45.859927 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964624}
+2026-03-31T19:13:47.970687 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:13:52.985803 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:13:55.490670 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964634}
+2026-03-31T19:13:58.007841 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:14:03.030104 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:14:05.522030 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964644}
+2026-03-31T19:14:08.051584 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:14:13.071998 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:14:15.761364 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964654}
+2026-03-31T19:14:18.094191 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:14:23.113768 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:14:28.137355 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:14:33.158910 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:14:49.406026 | heartbeat missing from service_a
+2026-03-31T19:14:49.408636 | service_a_running=True heartbeat_ok=False
+2026-03-31T19:14:49.555817 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964664}
+2026-03-31T19:14:49.958101 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964684}
+2026-03-31T19:14:49.958432 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964674}
+2026-03-31T19:14:54.439572 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:14:55.903706 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964694}
+2026-03-31T19:14:59.460467 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:15:04.482663 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:15:08.210138 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964704}
+2026-03-31T19:15:09.504359 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:15:14.529634 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:15:17.818091 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964714}
+2026-03-31T19:15:19.551078 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:15:24.573753 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:15:25.659961 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964724}
+2026-03-31T19:15:29.595571 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:15:34.617800 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:15:35.645546 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964734}
+2026-03-31T19:15:39.643212 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:15:44.664825 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:15:49.687457 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:15:50.333416 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964744}
+2026-03-31T19:15:54.708879 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:15:56.732631 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964754}
+2026-03-31T19:15:59.730812 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:16:04.752395 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:16:05.540971 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964764}
+2026-03-31T19:16:09.774954 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:16:14.796048 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:16:15.603204 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964774}
+2026-03-31T19:16:19.817288 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:16:24.839286 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:16:25.833194 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964784}
+2026-03-31T19:16:29.861781 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:16:34.886169 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:16:35.673104 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964794}
+2026-03-31T19:16:39.907701 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:16:44.931287 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:16:48.547355 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964804}
+2026-03-31T19:16:49.951477 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:16:54.973676 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:16:59.995385 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:17:18.652459 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964804}
+2026-03-31T19:17:43.434667 | heartbeat missing from service_a
+2026-03-31T19:17:43.437265 | service_a_running=True heartbeat_ok=False
+2026-03-31T19:17:48.460484 | service_a_running=True heartbeat_ok=False
+2026-03-31T19:17:52.036821 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964814}
+2026-03-31T19:17:52.037307 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964824}
+2026-03-31T19:17:53.481920 | service_a_running=True heartbeat_ok=False
+2026-03-31T19:17:58.504584 | service_a_running=True heartbeat_ok=False
+2026-03-31T19:18:03.531495 | service_a_running=True heartbeat_ok=False
+2026-03-31T19:18:08.554431 | service_a_running=True heartbeat_ok=False
+2026-03-31T19:18:13.575264 | service_a_running=True heartbeat_ok=False
+2026-03-31T19:18:14.328988 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964834}
+2026-03-31T19:18:14.461662 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964844}
+2026-03-31T19:18:18.594915 | service_a_running=True heartbeat_ok=False
+2026-03-31T19:18:23.607750 | service_a_running=True heartbeat_ok=False
+2026-03-31T19:18:23.775383 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964874}
+2026-03-31T19:18:23.775574 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964884}
+2026-03-31T19:18:23.775711 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964854}
+2026-03-31T19:18:23.775832 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964864}
+2026-03-31T19:18:24.600134 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964894}
+2026-03-31T19:18:28.628183 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:18:29.919496 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964904}
+2026-03-31T19:18:33.649708 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:18:36.068710 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964914}
+2026-03-31T19:18:38.673432 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:18:43.735577 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:18:46.180597 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964924}
+2026-03-31T19:18:48.759368 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:18:53.781017 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:18:57.362586 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964934}
+2026-03-31T19:18:58.803577 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:19:03.820433 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:19:07.193968 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964944}
+2026-03-31T19:19:08.843170 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:19:13.863829 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:19:15.814019 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964954}
+2026-03-31T19:19:18.886272 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:19:23.906432 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:19:26.246993 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964964}
+2026-03-31T19:19:28.926501 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:19:33.947516 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:19:37.511589 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964974}
+2026-03-31T19:19:38.967736 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:19:44.029573 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:19:46.127024 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964984}
+2026-03-31T19:19:49.091670 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:19:54.153850 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:19:56.793022 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964994}
+2026-03-31T19:19:59.215678 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:20:04.277940 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:20:05.804387 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774965004}
+2026-03-31T19:20:09.339929 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:20:14.401748 | service_a_running=True heartbeat_ok=True
+2026-03-31T19:20:16.008360 | HEARTBEAT RECEIVED {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774965014}

@@ -1,7 +1,7 @@
 {
   "device_id": "device-001",
   "service_a_running": true,
-  "heartbeat_ok": false,
-  "last_heartbeat_ts": 1774964444,
-  "timestamp": 1774964532
+  "heartbeat_ok": true,
+  "last_heartbeat_ts": 1774965004,
+  "timestamp": 1774965014
 }

@@ -15147,3 +15147,150 @@
 2026-03-31T19:12:09.630036 | SENT {'device_id': 'device-001', 'temperature': 27, 'humidity': 45, 'service': 'service_a', 'timestamp': 1774964529}
 2026-03-31T19:12:14.630534 | SENT {'device_id': 'device-001', 'temperature': 26, 'humidity': 44, 'service': 'service_a', 'timestamp': 1774964534}
 2026-03-31T19:12:14.630852 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964534}
+2026-03-31T19:12:19.631544 | SENT {'device_id': 'device-001', 'temperature': 34, 'humidity': 75, 'service': 'service_a', 'timestamp': 1774964539}
+2026-03-31T19:12:20.246924 | DISCONNECTED RC=Unspecified error
+2026-03-31T19:12:24.632323 | SENT {'device_id': 'device-001', 'temperature': 20, 'humidity': 77, 'service': 'service_a', 'timestamp': 1774964544}
+2026-03-31T19:12:24.632634 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964544}
+2026-03-31T19:12:29.633296 | SENT {'device_id': 'device-001', 'temperature': 37, 'humidity': 55, 'service': 'service_a', 'timestamp': 1774964549}
+2026-03-31T19:12:34.634075 | SENT {'device_id': 'device-001', 'temperature': 20, 'humidity': 72, 'service': 'service_a', 'timestamp': 1774964554}
+2026-03-31T19:12:34.634406 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964554}
+2026-03-31T19:12:39.635024 | SENT {'device_id': 'device-001', 'temperature': 36, 'humidity': 80, 'service': 'service_a', 'timestamp': 1774964559}
+2026-03-31T19:12:41.555278 | CONNECTED RC=Success
+2026-03-31T19:12:44.635848 | SENT {'device_id': 'device-001', 'temperature': 21, 'humidity': 41, 'service': 'service_a', 'timestamp': 1774964564}
+2026-03-31T19:12:44.636373 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964564}
+2026-03-31T19:12:49.636884 | SENT {'device_id': 'device-001', 'temperature': 40, 'humidity': 59, 'service': 'service_a', 'timestamp': 1774964569}
+2026-03-31T19:12:54.637527 | SENT {'device_id': 'device-001', 'temperature': 37, 'humidity': 75, 'service': 'service_a', 'timestamp': 1774964574}
+2026-03-31T19:12:54.638020 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964574}
+2026-03-31T19:12:59.638513 | SENT {'device_id': 'device-001', 'temperature': 31, 'humidity': 42, 'service': 'service_a', 'timestamp': 1774964579}
+2026-03-31T19:13:04.639052 | SENT {'device_id': 'device-001', 'temperature': 26, 'humidity': 46, 'service': 'service_a', 'timestamp': 1774964584}
+2026-03-31T19:13:04.639607 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964584}
+2026-03-31T19:13:09.640150 | SENT {'device_id': 'device-001', 'temperature': 34, 'humidity': 66, 'service': 'service_a', 'timestamp': 1774964589}
+2026-03-31T19:13:14.640683 | SENT {'device_id': 'device-001', 'temperature': 32, 'humidity': 69, 'service': 'service_a', 'timestamp': 1774964594}
+2026-03-31T19:13:14.640964 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964594}
+2026-03-31T19:13:19.641393 | SENT {'device_id': 'device-001', 'temperature': 32, 'humidity': 53, 'service': 'service_a', 'timestamp': 1774964599}
+2026-03-31T19:13:24.641799 | SENT {'device_id': 'device-001', 'temperature': 29, 'humidity': 60, 'service': 'service_a', 'timestamp': 1774964604}
+2026-03-31T19:13:24.642033 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964604}
+2026-03-31T19:13:29.642391 | SENT {'device_id': 'device-001', 'temperature': 28, 'humidity': 41, 'service': 'service_a', 'timestamp': 1774964609}
+2026-03-31T19:13:34.642880 | SENT {'device_id': 'device-001', 'temperature': 20, 'humidity': 75, 'service': 'service_a', 'timestamp': 1774964614}
+2026-03-31T19:13:34.643220 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964614}
+2026-03-31T19:13:39.643753 | SENT {'device_id': 'device-001', 'temperature': 30, 'humidity': 40, 'service': 'service_a', 'timestamp': 1774964619}
+2026-03-31T19:13:44.644285 | SENT {'device_id': 'device-001', 'temperature': 27, 'humidity': 47, 'service': 'service_a', 'timestamp': 1774964624}
+2026-03-31T19:13:44.644516 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964624}
+2026-03-31T19:13:49.644949 | SENT {'device_id': 'device-001', 'temperature': 36, 'humidity': 65, 'service': 'service_a', 'timestamp': 1774964629}
+2026-03-31T19:13:54.645805 | SENT {'device_id': 'device-001', 'temperature': 26, 'humidity': 50, 'service': 'service_a', 'timestamp': 1774964634}
+2026-03-31T19:13:54.646347 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964634}
+2026-03-31T19:13:59.646930 | SENT {'device_id': 'device-001', 'temperature': 26, 'humidity': 60, 'service': 'service_a', 'timestamp': 1774964639}
+2026-03-31T19:14:04.647917 | SENT {'device_id': 'device-001', 'temperature': 36, 'humidity': 52, 'service': 'service_a', 'timestamp': 1774964644}
+2026-03-31T19:14:04.648422 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964644}
+2026-03-31T19:14:09.648995 | SENT {'device_id': 'device-001', 'temperature': 37, 'humidity': 52, 'service': 'service_a', 'timestamp': 1774964649}
+2026-03-31T19:14:14.649750 | SENT {'device_id': 'device-001', 'temperature': 31, 'humidity': 46, 'service': 'service_a', 'timestamp': 1774964654}
+2026-03-31T19:14:14.650104 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964654}
+2026-03-31T19:14:19.650522 | SENT {'device_id': 'device-001', 'temperature': 36, 'humidity': 71, 'service': 'service_a', 'timestamp': 1774964659}
+2026-03-31T19:14:24.651056 | SENT {'device_id': 'device-001', 'temperature': 27, 'humidity': 56, 'service': 'service_a', 'timestamp': 1774964664}
+2026-03-31T19:14:24.651435 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964664}
+2026-03-31T19:14:29.696832 | SENT {'device_id': 'device-001', 'temperature': 39, 'humidity': 57, 'service': 'service_a', 'timestamp': 1774964669}
+2026-03-31T19:14:34.697538 | SENT {'device_id': 'device-001', 'temperature': 40, 'humidity': 79, 'service': 'service_a', 'timestamp': 1774964674}
+2026-03-31T19:14:34.697983 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964674}
+2026-03-31T19:14:39.698703 | SENT {'device_id': 'device-001', 'temperature': 29, 'humidity': 75, 'service': 'service_a', 'timestamp': 1774964679}
+2026-03-31T19:14:44.699440 | SENT {'device_id': 'device-001', 'temperature': 28, 'humidity': 50, 'service': 'service_a', 'timestamp': 1774964684}
+2026-03-31T19:14:44.699833 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964684}
+2026-03-31T19:14:49.700250 | SENT {'device_id': 'device-001', 'temperature': 29, 'humidity': 65, 'service': 'service_a', 'timestamp': 1774964689}
+2026-03-31T19:14:54.700744 | SENT {'device_id': 'device-001', 'temperature': 28, 'humidity': 56, 'service': 'service_a', 'timestamp': 1774964694}
+2026-03-31T19:14:54.701143 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964694}
+2026-03-31T19:14:59.702057 | SENT {'device_id': 'device-001', 'temperature': 36, 'humidity': 57, 'service': 'service_a', 'timestamp': 1774964699}
+2026-03-31T19:15:04.702942 | SENT {'device_id': 'device-001', 'temperature': 24, 'humidity': 60, 'service': 'service_a', 'timestamp': 1774964704}
+2026-03-31T19:15:04.703432 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964704}
+2026-03-31T19:15:09.704312 | SENT {'device_id': 'device-001', 'temperature': 32, 'humidity': 64, 'service': 'service_a', 'timestamp': 1774964709}
+2026-03-31T19:15:14.705169 | SENT {'device_id': 'device-001', 'temperature': 35, 'humidity': 49, 'service': 'service_a', 'timestamp': 1774964714}
+2026-03-31T19:15:14.705779 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964714}
+2026-03-31T19:15:19.706399 | SENT {'device_id': 'device-001', 'temperature': 23, 'humidity': 58, 'service': 'service_a', 'timestamp': 1774964719}
+2026-03-31T19:15:24.707058 | SENT {'device_id': 'device-001', 'temperature': 25, 'humidity': 57, 'service': 'service_a', 'timestamp': 1774964724}
+2026-03-31T19:15:24.707481 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964724}
+2026-03-31T19:15:29.708000 | SENT {'device_id': 'device-001', 'temperature': 26, 'humidity': 61, 'service': 'service_a', 'timestamp': 1774964729}
+2026-03-31T19:15:34.708675 | SENT {'device_id': 'device-001', 'temperature': 20, 'humidity': 54, 'service': 'service_a', 'timestamp': 1774964734}
+2026-03-31T19:15:34.709056 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964734}
+2026-03-31T19:15:39.709578 | SENT {'device_id': 'device-001', 'temperature': 40, 'humidity': 51, 'service': 'service_a', 'timestamp': 1774964739}
+2026-03-31T19:15:44.710304 | SENT {'device_id': 'device-001', 'temperature': 32, 'humidity': 74, 'service': 'service_a', 'timestamp': 1774964744}
+2026-03-31T19:15:44.710677 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964744}
+2026-03-31T19:15:49.711593 | SENT {'device_id': 'device-001', 'temperature': 27, 'humidity': 40, 'service': 'service_a', 'timestamp': 1774964749}
+2026-03-31T19:15:54.712258 | SENT {'device_id': 'device-001', 'temperature': 23, 'humidity': 56, 'service': 'service_a', 'timestamp': 1774964754}
+2026-03-31T19:15:54.712618 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964754}
+2026-03-31T19:15:59.713137 | SENT {'device_id': 'device-001', 'temperature': 27, 'humidity': 71, 'service': 'service_a', 'timestamp': 1774964759}
+2026-03-31T19:16:04.714166 | SENT {'device_id': 'device-001', 'temperature': 22, 'humidity': 61, 'service': 'service_a', 'timestamp': 1774964764}
+2026-03-31T19:16:04.714897 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964764}
+2026-03-31T19:16:09.715494 | SENT {'device_id': 'device-001', 'temperature': 36, 'humidity': 58, 'service': 'service_a', 'timestamp': 1774964769}
+2026-03-31T19:16:14.716585 | SENT {'device_id': 'device-001', 'temperature': 36, 'humidity': 75, 'service': 'service_a', 'timestamp': 1774964774}
+2026-03-31T19:16:14.717026 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964774}
+2026-03-31T19:16:19.717862 | SENT {'device_id': 'device-001', 'temperature': 28, 'humidity': 67, 'service': 'service_a', 'timestamp': 1774964779}
+2026-03-31T19:16:24.718809 | SENT {'device_id': 'device-001', 'temperature': 24, 'humidity': 51, 'service': 'service_a', 'timestamp': 1774964784}
+2026-03-31T19:16:24.719345 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964784}
+2026-03-31T19:16:29.720281 | SENT {'device_id': 'device-001', 'temperature': 28, 'humidity': 52, 'service': 'service_a', 'timestamp': 1774964789}
+2026-03-31T19:16:34.721453 | SENT {'device_id': 'device-001', 'temperature': 35, 'humidity': 64, 'service': 'service_a', 'timestamp': 1774964794}
+2026-03-31T19:16:34.721899 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964794}
+2026-03-31T19:16:39.722701 | SENT {'device_id': 'device-001', 'temperature': 32, 'humidity': 61, 'service': 'service_a', 'timestamp': 1774964799}
+2026-03-31T19:16:44.723646 | SENT {'device_id': 'device-001', 'temperature': 37, 'humidity': 50, 'service': 'service_a', 'timestamp': 1774964804}
+2026-03-31T19:16:44.724047 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964804}
+2026-03-31T19:16:49.724507 | SENT {'device_id': 'device-001', 'temperature': 22, 'humidity': 61, 'service': 'service_a', 'timestamp': 1774964809}
+2026-03-31T19:16:54.725113 | SENT {'device_id': 'device-001', 'temperature': 38, 'humidity': 59, 'service': 'service_a', 'timestamp': 1774964814}
+2026-03-31T19:16:54.725558 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964814}
+2026-03-31T19:16:59.725970 | SENT {'device_id': 'device-001', 'temperature': 35, 'humidity': 49, 'service': 'service_a', 'timestamp': 1774964819}
+2026-03-31T19:17:04.726511 | SENT {'device_id': 'device-001', 'temperature': 35, 'humidity': 64, 'service': 'service_a', 'timestamp': 1774964824}
+2026-03-31T19:17:04.726845 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964824}
+2026-03-31T19:17:09.727355 | SENT {'device_id': 'device-001', 'temperature': 23, 'humidity': 46, 'service': 'service_a', 'timestamp': 1774964829}
+2026-03-31T19:17:14.727999 | SENT {'device_id': 'device-001', 'temperature': 31, 'humidity': 74, 'service': 'service_a', 'timestamp': 1774964834}
+2026-03-31T19:17:14.728434 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964834}
+2026-03-31T19:17:19.728982 | SENT {'device_id': 'device-001', 'temperature': 35, 'humidity': 63, 'service': 'service_a', 'timestamp': 1774964839}
+2026-03-31T19:17:24.729570 | SENT {'device_id': 'device-001', 'temperature': 29, 'humidity': 41, 'service': 'service_a', 'timestamp': 1774964844}
+2026-03-31T19:17:24.729847 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964844}
+2026-03-31T19:17:29.730467 | SENT {'device_id': 'device-001', 'temperature': 37, 'humidity': 76, 'service': 'service_a', 'timestamp': 1774964849}
+2026-03-31T19:17:34.731438 | SENT {'device_id': 'device-001', 'temperature': 39, 'humidity': 69, 'service': 'service_a', 'timestamp': 1774964854}
+2026-03-31T19:17:34.731808 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964854}
+2026-03-31T19:17:39.732255 | SENT {'device_id': 'device-001', 'temperature': 24, 'humidity': 50, 'service': 'service_a', 'timestamp': 1774964859}
+2026-03-31T19:17:44.732986 | SENT {'device_id': 'device-001', 'temperature': 38, 'humidity': 62, 'service': 'service_a', 'timestamp': 1774964864}
+2026-03-31T19:17:44.733381 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964864}
+2026-03-31T19:17:49.733936 | SENT {'device_id': 'device-001', 'temperature': 36, 'humidity': 48, 'service': 'service_a', 'timestamp': 1774964869}
+2026-03-31T19:17:54.735071 | SENT {'device_id': 'device-001', 'temperature': 29, 'humidity': 64, 'service': 'service_a', 'timestamp': 1774964874}
+2026-03-31T19:17:54.735542 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964874}
+2026-03-31T19:17:59.736071 | SENT {'device_id': 'device-001', 'temperature': 35, 'humidity': 76, 'service': 'service_a', 'timestamp': 1774964879}
+2026-03-31T19:18:04.736767 | SENT {'device_id': 'device-001', 'temperature': 34, 'humidity': 66, 'service': 'service_a', 'timestamp': 1774964884}
+2026-03-31T19:18:04.737157 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964884}
+2026-03-31T19:18:09.737736 | SENT {'device_id': 'device-001', 'temperature': 36, 'humidity': 62, 'service': 'service_a', 'timestamp': 1774964889}
+2026-03-31T19:18:14.738337 | SENT {'device_id': 'device-001', 'temperature': 25, 'humidity': 46, 'service': 'service_a', 'timestamp': 1774964894}
+2026-03-31T19:18:14.738653 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964894}
+2026-03-31T19:18:19.780913 | SENT {'device_id': 'device-001', 'temperature': 39, 'humidity': 47, 'service': 'service_a', 'timestamp': 1774964899}
+2026-03-31T19:18:24.781686 | SENT {'device_id': 'device-001', 'temperature': 27, 'humidity': 51, 'service': 'service_a', 'timestamp': 1774964904}
+2026-03-31T19:18:24.782146 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964904}
+2026-03-31T19:18:29.782624 | SENT {'device_id': 'device-001', 'temperature': 36, 'humidity': 77, 'service': 'service_a', 'timestamp': 1774964909}
+2026-03-31T19:18:34.783401 | SENT {'device_id': 'device-001', 'temperature': 24, 'humidity': 68, 'service': 'service_a', 'timestamp': 1774964914}
+2026-03-31T19:18:34.783921 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964914}
+2026-03-31T19:18:39.784561 | SENT {'device_id': 'device-001', 'temperature': 32, 'humidity': 52, 'service': 'service_a', 'timestamp': 1774964919}
+2026-03-31T19:18:44.785525 | SENT {'device_id': 'device-001', 'temperature': 29, 'humidity': 78, 'service': 'service_a', 'timestamp': 1774964924}
+2026-03-31T19:18:44.786008 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964924}
+2026-03-31T19:18:49.786697 | SENT {'device_id': 'device-001', 'temperature': 37, 'humidity': 49, 'service': 'service_a', 'timestamp': 1774964929}
+2026-03-31T19:18:54.787457 | SENT {'device_id': 'device-001', 'temperature': 36, 'humidity': 75, 'service': 'service_a', 'timestamp': 1774964934}
+2026-03-31T19:18:54.787829 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964934}
+2026-03-31T19:18:59.832767 | SENT {'device_id': 'device-001', 'temperature': 37, 'humidity': 64, 'service': 'service_a', 'timestamp': 1774964939}
+2026-03-31T19:19:04.833132 | SENT {'device_id': 'device-001', 'temperature': 33, 'humidity': 49, 'service': 'service_a', 'timestamp': 1774964944}
+2026-03-31T19:19:04.833409 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964944}
+2026-03-31T19:19:09.833895 | SENT {'device_id': 'device-001', 'temperature': 39, 'humidity': 49, 'service': 'service_a', 'timestamp': 1774964949}
+2026-03-31T19:19:14.834828 | SENT {'device_id': 'device-001', 'temperature': 21, 'humidity': 67, 'service': 'service_a', 'timestamp': 1774964954}
+2026-03-31T19:19:14.835313 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964954}
+2026-03-31T19:19:19.835838 | SENT {'device_id': 'device-001', 'temperature': 40, 'humidity': 64, 'service': 'service_a', 'timestamp': 1774964959}
+2026-03-31T19:19:24.836755 | SENT {'device_id': 'device-001', 'temperature': 24, 'humidity': 49, 'service': 'service_a', 'timestamp': 1774964964}
+2026-03-31T19:19:24.837306 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964964}
+2026-03-31T19:19:29.838182 | SENT {'device_id': 'device-001', 'temperature': 40, 'humidity': 50, 'service': 'service_a', 'timestamp': 1774964969}
+2026-03-31T19:19:34.839265 | SENT {'device_id': 'device-001', 'temperature': 38, 'humidity': 69, 'service': 'service_a', 'timestamp': 1774964974}
+2026-03-31T19:19:34.839785 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964974}
+2026-03-31T19:19:39.840816 | SENT {'device_id': 'device-001', 'temperature': 27, 'humidity': 73, 'service': 'service_a', 'timestamp': 1774964979}
+2026-03-31T19:19:44.841817 | SENT {'device_id': 'device-001', 'temperature': 26, 'humidity': 78, 'service': 'service_a', 'timestamp': 1774964984}
+2026-03-31T19:19:44.842356 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964984}
+2026-03-31T19:19:49.843282 | SENT {'device_id': 'device-001', 'temperature': 29, 'humidity': 70, 'service': 'service_a', 'timestamp': 1774964989}
+2026-03-31T19:19:54.844442 | SENT {'device_id': 'device-001', 'temperature': 39, 'humidity': 41, 'service': 'service_a', 'timestamp': 1774964994}
+2026-03-31T19:19:54.844849 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774964994}
+2026-03-31T19:19:59.845749 | SENT {'device_id': 'device-001', 'temperature': 20, 'humidity': 46, 'service': 'service_a', 'timestamp': 1774964999}
+2026-03-31T19:20:04.846701 | SENT {'device_id': 'device-001', 'temperature': 36, 'humidity': 78, 'service': 'service_a', 'timestamp': 1774965004}
+2026-03-31T19:20:04.847202 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774965004}
+2026-03-31T19:20:09.848072 | SENT {'device_id': 'device-001', 'temperature': 28, 'humidity': 74, 'service': 'service_a', 'timestamp': 1774965009}
+2026-03-31T19:20:14.849133 | SENT {'device_id': 'device-001', 'temperature': 30, 'humidity': 68, 'service': 'service_a', 'timestamp': 1774965014}
+2026-03-31T19:20:14.849519 | HEARTBEAT {'device_id': 'device-001', 'service': 'service_a', 'heartbeat': 'alive', 'timestamp': 1774965014}
+2026-03-31T19:20:19.850526 | SENT {'device_id': 'device-001', 'temperature': 32, 'humidity': 74, 'service': 'service_a', 'timestamp': 1774965019}
